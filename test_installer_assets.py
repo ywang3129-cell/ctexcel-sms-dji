@@ -189,7 +189,7 @@ class InstallerAssetTests(unittest.TestCase):
             )
             self.assertEqual(completed.returncode, 0, completed.stdout + completed.stderr)
             plan = json.loads(completed.stdout)
-            self.assertEqual(Path(plan["install_path"]), install_path)
+            self.assertEqual(Path(plan["install_path"]).resolve(), install_path.resolve())
             self.assertEqual(set(plan["private_files_present"]), set(private_files))
             self.assertTrue(plan["will_backup_private_data"])
             self.assertTrue(plan["will_remove_install_directory"])
@@ -663,7 +663,7 @@ namespace CTExcelSmsDjiInstaller
 
             safe = subprocess.run([str(output_path), str(safe_target)], **run_options)
             self.assertEqual(safe.returncode, 0, safe.stdout + safe.stderr)
-            self.assertEqual(Path(safe.stdout.strip()), safe_target)
+            self.assertEqual(Path(safe.stdout.strip()).resolve(), safe_target.resolve())
 
             repair_target = temporary_path / "repair-target"
             repair_target.mkdir()
