@@ -1,5 +1,46 @@
 # CTExcel SMS Tool / 短信工具（DJI QDC507）
 
+> [!WARNING]
+> **下载安全提示 / Download Security Notice**
+>
+> 本项目唯一官方预编译安装包发布渠道为：
+> **[GitHub Releases — ywang3129-cell/ctexcel-sms-dji](https://github.com/ywang3129-cell/ctexcel-sms-dji/releases)**
+>
+> 其他同名仓库提供的、未经本项目维护者授权的 ZIP 或 EXE 文件，不属于本项目官方发布版本，其来源、完整性及安全性均未经本项目维护者验证。请勿将其视为官方安装包。
+>
+> **安装前请核对 SHA-256：**
+>
+> 1. 从上述 Releases 页面下载 `CTExcel-SMS-DJI-Setup-v*.exe` 和同版本的 `SHA256SUMS.txt`。
+> 2. 在下载目录中打开 PowerShell，执行以下命令：
+>
+>    ```powershell
+>    Get-FileHash -Path ".\CTExcel-SMS-DJI-Setup-v*.exe" -Algorithm SHA256
+>    ```
+>
+> 3. 将输出的 `Hash` 与 `SHA256SUMS.txt` 中对应文件的校验值进行比较（不区分大小写）。若校验值不一致或无法取得可信的校验值，请勿运行安装包。
+>
+> 当前官方安装器尚未进行商业代码签名，Windows 可能显示“未知发布者”。请务必核实下载来源及 SHA-256 校验值。
+>
+> ---
+>
+> The only official distribution channel for prebuilt installers of this project is:
+> **[GitHub Releases — ywang3129-cell/ctexcel-sms-dji](https://github.com/ywang3129-cell/ctexcel-sms-dji/releases)**
+>
+> ZIP or EXE files distributed by other repositories under the same project name without the maintainer's authorization are not official releases. Their origin, integrity, and security have not been verified by the project maintainer. Do not treat them as official installers.
+>
+> **Verify the SHA-256 checksum before installation:**
+>
+> 1. Download `CTExcel-SMS-DJI-Setup-v*.exe` and the corresponding `SHA256SUMS.txt` from the Releases page above.
+> 2. Open PowerShell in the download directory and run:
+>
+>    ```powershell
+>    Get-FileHash -Path ".\CTExcel-SMS-DJI-Setup-v*.exe" -Algorithm SHA256
+>    ```
+>
+> 3. Compare the resulting `Hash` with the checksum for the corresponding file in `SHA256SUMS.txt` (case-insensitive). Do not run the installer if the checksum does not match or a trusted reference checksum is unavailable.
+>
+> The official installer is currently not commercially code-signed, and Windows may display an "Unknown publisher" warning. Always verify the download source and SHA-256 checksum before execution.
+
 [中文](#中文) | [English](#english)
 
 <a id="中文"></a>
